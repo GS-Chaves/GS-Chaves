@@ -10,7 +10,7 @@
 <!--START_SECTION:waka-->
 
 ```scala
-From: 08 April 2025 - To: 19 December 2026
+From: 08 April 2025 - To: 20 December 2026
 
 Total Time: 614 hrs 20 mins
 
